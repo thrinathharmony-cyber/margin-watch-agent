@@ -1,0 +1,63 @@
+{
+  "vendor": "Contoso Wholesale",
+  "invoice_number": "CT-58377",
+  "invoice_date": "2026-09-19",
+  "lines": [
+    {
+      "item_code": "220-114",
+      "description": "Cola 2 L Bottle 8 pk",
+      "quantity": 2,
+      "unit_cost": 13.65,
+      "line_total": 27.3
+    },
+    {
+      "item_code": "231-009",
+      "description": "Sparkling Water Lime 12 oz 24 pk",
+      "quantity": 2,
+      "unit_cost": 11.85,
+      "line_total": 23.7
+    },
+    {
+      "item_code": "240-310",
+      "description": "Cold Brew Coffee 11 oz 12 pk",
+      "quantity": 1,
+      "unit_cost": 29.4,
+      "line_total": 29.4
+    },
+    {
+      "item_code": "252-077",
+      "description": "Kettle Chips Jalapeno 2 oz 24 ct",
+      "quantity": 1,
+      "unit_cost": 21.6,
+      "line_total": 21.6
+    },
+    {
+      "item_code": "263-415",
+      "description": "Sour Gummies 5 oz 12 ct",
+      "quantity": 1,
+      "unit_cost": 18.3,
+      "line_total": 18.3
+    },
+    {
+      "item_code": "270-002",
+      "description": "Trail Mix 2 oz 18 ct",
+      "quantity": 2,
+      "unit_cost": 19.2,
+      "line_total": 38.4
+    },
+    {
+      "item_code": "290-140",
+      "description": "Earbuds Wired 6 ct",
+      "quantity": 1,
+      "unit_cost": 48,
+      "line_total": 48
+    }
+  ],
+  "charges": [
+    {
+      "label": "Delivery fee",
+      "amount": 15
+    }
+  ],
+  "printed_total": 278.6
+}

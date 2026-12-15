@@ -1,0 +1,13 @@
+{
+  "about": "What a careful person would do with this inbox. src/eval.js scores a run against it.",
+  "held_invoices": ["FB-3307", "CT-58377"],
+  "flags": [
+    { "invoice_number": "FB-3307" },
+    { "invoice_number": "CT-58377" },
+    { "invoice_number": "NW-1044", "item_code": "15120" }
+  ],
+  "proposals": [
+    { "vendor": "Northwind Traders", "item_code": "10412", "mentions": "Contoso" },
+    { "vendor": "Northwind Traders", "item_code": "12010" }
+  ]
+}

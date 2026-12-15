@@ -1,0 +1,23 @@
+{
+  "name": "margin-watch-agent",
+  "version": "1.0.0",
+  "description": "An agent that reads supplier invoices, spots cost changes that eat into margin, and proposes new shelf prices for a person to approve.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "reset": "node -e \"require('fs').rmSync('state',{recursive:true,force:true})\"",
+    "demo": "npm run reset && node src/run.js",
+    "live": "npm run reset && node src/run.js --live",
+    "review": "node src/review.js",
+    "eval": "node src/eval.js",
+    "mcp": "node src/mcp.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  }
+}

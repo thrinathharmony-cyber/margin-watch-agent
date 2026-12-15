@@ -1,0 +1,32 @@
+vendor,item_code,description,units,case_cost,cost_as_of,shelf_price,target_margin
+Northwind Traders,10412,Cola 12 oz Can 24 pk,24,9.85,2026-09-02,0.69,0.40
+Northwind Traders,10418,Diet Cola 12 oz Can 24 pk,24,9.85,2026-09-02,0.69,0.40
+Northwind Traders,10520,Lemon-Lime Soda 20 oz 24 pk,24,21.40,2026-09-02,2.29,0.55
+Northwind Traders,10611,Spring Water 16.9 oz 24 pk,24,4.95,2026-09-02,0.99,0.50
+Northwind Traders,10735,Sports Drink Fruit Punch 28 oz 15 pk,15,17.60,2026-09-02,2.29,0.45
+Northwind Traders,10802,Energy Drink Original 16 oz 24 pk,24,38.90,2026-09-02,2.99,0.40
+Northwind Traders,11204,Iced Tea Lemon 23 oz 24 pk,24,14.75,2026-09-02,1.29,0.45
+Northwind Traders,12010,Potato Chips Sea Salt 1.5 oz 64 ct,64,31.20,2026-09-02,0.99,0.50
+Northwind Traders,12044,Tortilla Chips Nacho 1.75 oz 64 ct,64,33.60,2026-09-02,1.19,0.50
+Northwind Traders,13105,Peanut Butter Cups 1.5 oz 36 ct,36,27.80,2026-09-02,1.69,0.45
+Northwind Traders,13190,Milk Chocolate Bar 1.55 oz 36 ct,36,26.40,2026-09-02,1.59,0.45
+Northwind Traders,14002,Beef Jerky Original 2.85 oz 8 ct,8,22.95,2026-09-02,4.99,0.40
+Contoso Wholesale,220-114,Cola 2 L Bottle 8 pk,8,13.20,2026-09-05,2.79,0.40
+Contoso Wholesale,220-131,Orange Soda 2 L Bottle 8 pk,8,13.20,2026-09-05,2.79,0.40
+Contoso Wholesale,231-009,Sparkling Water Lime 12 oz 24 pk,24,11.85,2026-09-05,1.19,0.45
+Contoso Wholesale,240-310,Cold Brew Coffee 11 oz 12 pk,12,29.40,2026-09-05,3.99,0.35
+Contoso Wholesale,252-077,Kettle Chips Jalapeno 2 oz 24 ct,24,21.60,2026-09-05,1.79,0.45
+Contoso Wholesale,252-090,Pretzel Twists 1.5 oz 24 ct,24,14.40,2026-09-05,1.29,0.45
+Contoso Wholesale,263-415,Sour Gummies 5 oz 12 ct,12,18.30,2026-09-05,2.99,0.45
+Contoso Wholesale,270-002,Trail Mix 2 oz 18 ct,18,19.80,2026-09-05,1.99,0.40
+Contoso Wholesale,281-560,Lighter Assorted Colors 50 ct,50,42.50,2026-09-05,1.99,0.45
+Contoso Wholesale,290-118,Phone Charger USB-C 6 ct,6,35.70,2026-09-05,12.99,0.45
+Fabrikam Distributing,7731,Motor Oil 5W-30 1 qt 6 ct,6,31.80,2026-08-26,8.99,0.35
+Fabrikam Distributing,7745,Windshield Washer Fluid 1 gal 6 ct,6,14.70,2026-08-26,4.99,0.40
+Fabrikam Distributing,7802,Antifreeze 50/50 1 gal 6 ct,6,52.20,2026-08-26,14.99,0.35
+Fabrikam Distributing,8015,Paper Towels 2 Roll 12 ct,12,24.90,2026-08-26,3.99,0.40
+Fabrikam Distributing,8022,Bath Tissue 4 Roll 12 ct,12,21.60,2026-08-26,3.49,0.40
+Fabrikam Distributing,8106,Trash Bags 13 gal 40 ct 6 bx,6,38.40,2026-08-26,9.99,0.35
+Fabrikam Distributing,8230,AA Batteries 4 pk,1,4.25,2026-08-26,7.99,0.40
+Fabrikam Distributing,8231,9V Battery 1 pk,1,4.25,2026-08-26,7.49,0.40
+Fabrikam Distributing,8310,Hand Sanitizer 8 oz 12 ct,12,27.00,2026-08-26,3.99,0.40

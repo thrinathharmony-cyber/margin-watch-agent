@@ -1,0 +1,88 @@
+{
+  "vendor": "Contoso Wholesale",
+  "invoice_number": "CT-58210",
+  "invoice_date": "2026-09-05",
+  "lines": [
+    {
+      "item_code": "220-114",
+      "description": "Cola 2 L Bottle 8 pk",
+      "quantity": 3,
+      "unit_cost": 13.2,
+      "line_total": 39.6
+    },
+    {
+      "item_code": "220-131",
+      "description": "Orange Soda 2 L Bottle 8 pk",
+      "quantity": 1,
+      "unit_cost": 13.2,
+      "line_total": 13.2
+    },
+    {
+      "item_code": "231-009",
+      "description": "Sparkling Water Lime 12 oz 24 pk",
+      "quantity": 2,
+      "unit_cost": 11.85,
+      "line_total": 23.7
+    },
+    {
+      "item_code": "240-310",
+      "description": "Cold Brew Coffee 11 oz 12 pk",
+      "quantity": 1,
+      "unit_cost": 29.4,
+      "line_total": 29.4
+    },
+    {
+      "item_code": "252-077",
+      "description": "Kettle Chips Jalapeno 2 oz 24 ct",
+      "quantity": 1,
+      "unit_cost": 21.6,
+      "line_total": 21.6
+    },
+    {
+      "item_code": "252-090",
+      "description": "Pretzel Twists 1.5 oz 24 ct",
+      "quantity": 1,
+      "unit_cost": 14.4,
+      "line_total": 14.4
+    },
+    {
+      "item_code": "263-415",
+      "description": "Sour Gummies 5 oz 12 ct",
+      "quantity": 2,
+      "unit_cost": 18.3,
+      "line_total": 36.6
+    },
+    {
+      "item_code": "270-002",
+      "description": "Trail Mix 2 oz 18 ct",
+      "quantity": 1,
+      "unit_cost": 19.8,
+      "line_total": 19.8
+    },
+    {
+      "item_code": "281-560",
+      "description": "Lighter Assorted Colors 50 ct",
+      "quantity": 1,
+      "unit_cost": 42.5,
+      "line_total": 42.5
+    },
+    {
+      "item_code": "290-118",
+      "description": "Phone Charger USB-C 6 ct",
+      "quantity": 1,
+      "unit_cost": 35.7,
+      "line_total": 35.7
+    }
+  ],
+  "charges": [
+    {
+      "label": "Delivery fee",
+      "amount": 15
+    },
+    {
+      "label": "Bottle deposit",
+      "amount": 6.2
+    }
+  ],
+  "printed_total": 297.7
+}

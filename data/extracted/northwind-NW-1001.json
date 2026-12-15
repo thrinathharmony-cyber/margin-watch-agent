@@ -1,0 +1,93 @@
+{
+  "vendor": "Northwind Traders",
+  "invoice_number": "NW-1001",
+  "invoice_date": "2026-09-02",
+  "lines": [
+    {
+      "item_code": "10412",
+      "description": "Cola 12 oz Can 24 pk",
+      "quantity": 3,
+      "unit_cost": 9.85,
+      "line_total": 29.55
+    },
+    {
+      "item_code": "10418",
+      "description": "Diet Cola 12 oz Can 24 pk",
+      "quantity": 2,
+      "unit_cost": 9.85,
+      "line_total": 19.7
+    },
+    {
+      "item_code": "10520",
+      "description": "Lemon-Lime Soda 20 oz 24 pk",
+      "quantity": 2,
+      "unit_cost": 21.4,
+      "line_total": 42.8
+    },
+    {
+      "item_code": "10611",
+      "description": "Spring Water 16.9 oz 24 pk",
+      "quantity": 5,
+      "unit_cost": 4.95,
+      "line_total": 24.75
+    },
+    {
+      "item_code": "10735",
+      "description": "Sports Drink Fruit Punch 28 oz 15 pk",
+      "quantity": 2,
+      "unit_cost": 17.6,
+      "line_total": 35.2
+    },
+    {
+      "item_code": "10802",
+      "description": "Energy Drink Original 16 oz 24 pk",
+      "quantity": 1,
+      "unit_cost": 38.9,
+      "line_total": 38.9
+    },
+    {
+      "item_code": "11204",
+      "description": "Iced Tea Lemon 23 oz 24 pk",
+      "quantity": 2,
+      "unit_cost": 14.75,
+      "line_total": 29.5
+    },
+    {
+      "item_code": "12010",
+      "description": "Potato Chips Sea Salt 1.5 oz 64 ct",
+      "quantity": 1,
+      "unit_cost": 31.2,
+      "line_total": 31.2
+    },
+    {
+      "item_code": "12044",
+      "description": "Tortilla Chips Nacho 1.75 oz 64 ct",
+      "quantity": 1,
+      "unit_cost": 33.6,
+      "line_total": 33.6
+    },
+    {
+      "item_code": "13105",
+      "description": "Peanut Butter Cups 1.5 oz 36 ct",
+      "quantity": 2,
+      "unit_cost": 27.8,
+      "line_total": 55.6
+    },
+    {
+      "item_code": "13190",
+      "description": "Milk Chocolate Bar 1.55 oz 36 ct",
+      "quantity": 2,
+      "unit_cost": 26.4,
+      "line_total": 52.8
+    },
+    {
+      "item_code": "14002",
+      "description": "Beef Jerky Original 2.85 oz 8 ct",
+      "quantity": 3,
+      "unit_cost": 22.95,
+      "line_total": 68.85
+    }
+  ],
+  "charges": [],
+  "printed_total": 462.45
+}

@@ -1,0 +1,72 @@
+{
+  "vendor": "Fabrikam Distributing",
+  "invoice_number": "FB-3307",
+  "invoice_date": "2026-09-09",
+  "lines": [
+    {
+      "item_code": "7731",
+      "description": "Motor Oil 5W-30 1 qt 6 ct",
+      "quantity": 2,
+      "unit_cost": 31.8,
+      "line_total": 63.6
+    },
+    {
+      "item_code": "7745",
+      "description": "Windshield Washer Fluid 1 gal 6 ct",
+      "quantity": 2,
+      "unit_cost": 14.7,
+      "line_total": 29.4
+    },
+    {
+      "item_code": "7802",
+      "description": "Antifreeze 50/50 1 gal 6 ct",
+      "quantity": 1,
+      "unit_cost": 52.2,
+      "line_total": 52.2
+    },
+    {
+      "item_code": "8015",
+      "description": "Paper Towels 2 Roll 12 ct",
+      "quantity": 1,
+      "unit_cost": 24.9,
+      "line_total": 24.9
+    },
+    {
+      "item_code": "8022",
+      "description": "Bath Tissue 4 Roll 12 ct",
+      "quantity": 1,
+      "unit_cost": 21.6,
+      "line_total": 21.6
+    },
+    {
+      "item_code": "8106",
+      "description": "Trash Bags 13 gal 40 ct 6 bx",
+      "quantity": 1,
+      "unit_cost": 38.4,
+      "line_total": 38.4
+    },
+    {
+      "item_code": "8230",
+      "description": "AA Batteries 4 pk",
+      "quantity": 6,
+      "unit_cost": 4.25,
+      "line_total": 22.5
+    },
+    {
+      "item_code": "8231",
+      "description": "9V Battery 1 pk",
+      "quantity": 4,
+      "unit_cost": 4.25,
+      "line_total": 17
+    },
+    {
+      "item_code": "8310",
+      "description": "Hand Sanitizer 8 oz 12 ct",
+      "quantity": 1,
+      "unit_cost": 27,
+      "line_total": 27
+    }
+  ],
+  "charges": [],
+  "printed_total": 296.6
+}

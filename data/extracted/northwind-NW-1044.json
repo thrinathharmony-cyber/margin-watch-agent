@@ -1,0 +1,65 @@
+{
+  "vendor": "Northwind Traders",
+  "invoice_number": "NW-1044",
+  "invoice_date": "2026-09-16",
+  "lines": [
+    {
+      "item_code": "10412",
+      "description": "Cola 12 oz Can 24 pk",
+      "quantity": 4,
+      "unit_cost": 10.15,
+      "line_total": 40.6
+    },
+    {
+      "item_code": "10611",
+      "description": "Spring Water 16.9 oz 24 pk",
+      "quantity": 6,
+      "unit_cost": 4.95,
+      "line_total": 29.7
+    },
+    {
+      "item_code": "10735",
+      "description": "Sports Drink Fruit Punch 28 oz 15 pk",
+      "quantity": 2,
+      "unit_cost": 17.6,
+      "line_total": 35.2
+    },
+    {
+      "item_code": "10802",
+      "description": "Energy Drink Original 16 oz 24 pk",
+      "quantity": 2,
+      "unit_cost": 37.5,
+      "line_total": 75
+    },
+    {
+      "item_code": "12010",
+      "description": "Potato Chips Sea Salt 1.5 oz 64 ct",
+      "quantity": 1,
+      "unit_cost": 32.4,
+      "line_total": 32.4
+    },
+    {
+      "item_code": "13190",
+      "description": "Milk Chocolate Bar 1.55 oz 36 ct",
+      "quantity": 2,
+      "unit_cost": 26.4,
+      "line_total": 52.8
+    },
+    {
+      "item_code": "14002",
+      "description": "Beef Jerky Original 2.85 oz 8 ct",
+      "quantity": 2,
+      "unit_cost": 23.6,
+      "line_total": 47.2
+    },
+    {
+      "item_code": "15120",
+      "description": "Mint Gum 15 pc 12 ct",
+      "quantity": 3,
+      "unit_cost": 11.4,
+      "line_total": 34.2
+    }
+  ],
+  "charges": [],
+  "printed_total": 347.1
+}
